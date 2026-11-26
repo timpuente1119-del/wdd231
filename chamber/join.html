@@ -1,8 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-    <!DOCTYPE html>
-<html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -37,8 +35,77 @@
 
     <title>Chamber Join Page</title>
 </head>
-</head>
+
 <body>
-    
+    <header>
+        <img src="images/coins-solid-full.svg" alt="Chamber Logo" width="16" height="16">
+        <span>Maricopa Chamber of Commerce: Join</span>
+        <button id="ham-btn" class="hamburger" aria-label="Toggle navigation"></button>
+
+         <nav id="nav-bar" class="navigation">
+            <ul>
+                <li ><a href="https://timpuente1119-del.github.io/wdd231/chamber/index.html" >Home</a></li>
+                <li ><a href="https://timpuente1119-del.github.io/wdd231/chamber/directory.html" >Directory</a></li>
+                <li class="current"><a href="https://timpuente1119-del.github.io/wdd231/chamber/join.html" aria-current="page">Join</a></li>
+                <li><a href="#">Discover</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <form method="GET" action="thankyou.html" class="join-form">
+            <fieldset class="org-info">
+            <label for="first">First Name <input type="text" id="first" name="first" required autocomplete="given-name" title="Enter your first name here"></label>
+            <label for="last">Last Name <input type="text" required name="last" id="last" autocomplete="family-name" title="Enter your last name"></label>
+            <label for="org-title">Organizational Title <input type="text" id="org-title" name="org-title" autocomplete="organization-title" pattern="[A-Za-z\- ]{7,}" title="Enter your organizational title (Min: 7 characters; letters, spaces, and hyphens only)"></label>
+            <label for="email">Email <input type="email" name="email" id="email" autocomplete="email" placeholder="myemail@gmail.com" title="Enter your email address here" required></label>
+            <label for="phone-number">Phone Number <input type="tel" name="phone-number" id="phone-number" required autocomplete="tel" title="Enter your phone number here"></label>
+            <label for="org-name">Business/Organization Name <input type="text" required name="org-name" id="org-name" autocomplete="organization" title="Enter your business or organization name here"></label>
+            <label for="description">Description <textarea name="description" id="description"title="Enter your organization's description here" placeholder="Describe your business/organization"></textarea></label>
+            </fieldset>
+            
+            <fieldset class="member-choice">
+            <label for="level">Membership Level 
+                <select name="level" id="level" title="Choose your desired membership level">
+                    <option value="" disabled selected>Please select an option</option>
+                    <option value="np">Non-Profit</option>
+                    <option value="bronze">Bronze</option>
+                    <option value="silver">Silver</option>
+                    <option value="gold">Gold</option>
+                </select>
+            </label>
+            </fieldset>
+            
+            <input type="hidden" name="timestamp" id="timestamp">
+            <input type="submit" value="Join the Chamber">
+
+        </form>
+
+
+
+
+
+    </main>
+    <footer>
+        <div class="contact info">
+            <p>Maricopa Chamber of Commerce</p>
+            <p>123 Main Street</p>
+            <p>Maricopa, AZ 85139</p>
+            <p>Phone: (555) 555-5555</p>
+            <p>Email: info@maricopa-chamber.com</p>
+            
+
+        </div>
+        <div class="social">
+            <a href="https://github.com/timpuente1119-del/wdd231" target="_blank"><img src="images/github.svg" alt="My GitHub" width="16" height="16"></a>
+            <a href="https://www.linkedin.com/in/tim-puente/" target="_blank"><img src="images/linkedin.svg" alt="My LinkedIn Profile" width="16" height="16"></a>
+            <a href="https://www.pinterest.com/timpuente1119/" target="_blank"><img src="images/pinterest.svg" alt="My Pinterest Profile" width="16" height="16"></a>
+        </div>
+        <div>
+            <p>WDD 231 Class Project</p>
+            <p>Tim Puente</p>
+            <p>&copy; <span id="currentyear"></span> Maricopa Chamber of Commerce</p>
+            <p id="lastModified"></p>
+        </div>
+    </footer>
 </body>
 </html>

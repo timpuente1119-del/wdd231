@@ -290,6 +290,15 @@ figure{
     border: 1px solid var(--textcolor);
     
 }
+/* -------------------------------- JOIN PAGE SPECIFIC ------------------------------ */
+
+.join-form{
+    display: grid;
+}
+.org-info{
+    border-bottom: none;
+}
+
 /* -------------------------------- FOOTER ------------------------------ */
 footer{
     display: grid;
