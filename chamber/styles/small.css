@@ -291,6 +291,9 @@ figure{
     
 }
 /* -------------------------------- JOIN PAGE SPECIFIC ------------------------------ */
+.join-h1{
+    text-align: center;
+}
 .join{
     display: flex;
     flex-direction: column;
@@ -328,7 +331,7 @@ If not changed, both the label and input, if the label is wrapped around the inp
 }
 
 textarea{
-    height: fit-content;
+    height: auto;
 }
 
 #membership{
