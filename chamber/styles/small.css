@@ -379,7 +379,9 @@ textarea{
 
 #results{
     background-color: var(--textcolor);
-    color: var(--h2primary)
+    color: var(--h2primary);
+    border: 1px solid black;
+    border-radius: 4px;
 }
 /* -------------------------------- FOOTER ------------------------------ */
 footer{
