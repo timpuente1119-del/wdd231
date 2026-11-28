@@ -9,6 +9,7 @@ export function showMembership(level){
             ${level.benefits.map(benefit => `<li>${benefit}</li>`).join('')}
         
         </ul>
+        <p>Cost: ${level.cost}</p>
     `;
     modal.showModal();
     const closeModal=document.querySelector(".dialog-btn");
