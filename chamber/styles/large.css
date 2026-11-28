@@ -28,6 +28,16 @@
         display: grid;
         grid-template-columns: repeat(3, 1fr);
     }
+    /* -------------------------------- JOIN PAGE------------------------------ */
+
+    .join{
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+    }
+
+    #membership{
+        max-width: 500px;
+    }
 /* -------------------------------- NAVIGATION ------------------------------ */
     .navigation, .navigation.show{
         display: block;

@@ -21,6 +21,8 @@ const displayMembership = (levels) => {
         learnBtn.textContent = "Learn More";
         learnBtn.type = 'button';
 
+        card.classList.add(level.name.toLowerCase());
+
         
         
         learnBtn.addEventListener('click', () => {

@@ -291,12 +291,83 @@ figure{
     
 }
 /* -------------------------------- JOIN PAGE SPECIFIC ------------------------------ */
-
+.join{
+    display: flex;
+    flex-direction: column;
+}
 .join-form{
     display: grid;
+    grid-template-columns: 1fr;
+    padding: 5px;
+    
+    
+}
+/* Tim, freaking remember that <label> elements are inline by default
+If not changed, both the label and input, if the label is wrapped around the input, will be right next
+ to each other.  */
+.join-form label{
+    display: flex;
+    flex-direction: column;
+
+}
+
+.join-form input{
+    width: 100%;
+    /* this is to directly target the submit button. 
+    Running into an issue with aligning on the left hand side. */
+    &[type="submit"]{
+        width: fit-content;
+        justify-self: center;
+    }
 }
 .org-info{
-    border-bottom: none;
+    
+    display: flex;
+    flex-direction: column;
+
+}
+
+textarea{
+    height: fit-content;
+}
+
+#membership{
+    display: grid;
+    justify-content: center;
+    justify-items: stretch;
+    width: 100%;
+    margin: 5px;
+}
+
+#membership section{
+    border: 1px solid white; 
+    margin: 5px;
+    text-align: center;
+    border-radius: 4px;
+    width: 100%;
+    
+}
+
+.np{
+    background-color: white;
+    color: black;
+    
+}
+.bronze{
+    background-color: #8C5828 ;
+    color: #FFFBEB
+
+}
+
+.silver{
+    background-color: var(--textcolor);
+    color: var(--hovertextcolor);
+    
+}
+
+.gold{
+    background-color: #DAA520;
+    color: var(--h2primary);
 }
 
 /* -------------------------------- FOOTER ------------------------------ */
