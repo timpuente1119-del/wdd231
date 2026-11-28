@@ -334,12 +334,24 @@ textarea{
     height: auto;
 }
 
+@keyframes fadeIn{
+    0%{
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+    100%{
+        opacity: 1;
+        transform: translateY(0px);
+    }
+    
+}
 #membership{
     display: grid;
     justify-content: center;
     justify-items: stretch;
     width: 100%;
     margin: 5px;
+    
 }
 
 #membership section{
@@ -348,6 +360,9 @@ textarea{
     text-align: center;
     border-radius: 4px;
     width: 100%;
+    animation-name: fadeIn;
+    animation-duration: 2s;
+
     
 }
 
@@ -383,10 +398,37 @@ textarea{
     border: 1px solid black;
     border-radius: 4px;
 }
+
+dialog{
+    background-color: var(--textcolor);
+    color: var(--h2primary);
+    box-shadow: 5px 5px var(--textcolor);
+    width: 90%;
+    max-width: 600px;
+    padding: 0;
+    margin: auto;
+}
+
+dialog::backdrop{
+    background-color: rgb(0 0 0/50%);
+}
+
+.dialog-btn::before{
+    content: "\00d7";
+}
+
+.dialog-btn{
+    position: absolute;
+    
+    cursor: pointer;
+    top: 10px;
+    right: 10px;
+    border: 1px solid white;
+}
 /* -------------------------------- FOOTER ------------------------------ */
 footer{
     display: grid;
-    
+    border-top: 1px solid var(--textcolor);
     background-color: var(--primary);
     padding: 1rem 10px;
     text-align: left;
