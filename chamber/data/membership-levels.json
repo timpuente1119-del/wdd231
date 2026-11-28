@@ -1,0 +1,53 @@
+{
+    "levels":[
+        {
+            "level": 0,
+            "name": "NP",
+            "cost": "$0",
+            "benefits": [
+                
+                    
+                    "Entry in the Directory",
+                    "Invitation for annual meeting with the mayor"
+                
+            ]
+
+
+        },
+        {
+            "level": 1,
+            "name": "Bronze",
+            "cost": "$50",
+            "benefits": [
+                
+                    "Entry in the Directory",
+                    "Invitation for annual meeting with the mayor",
+                    "Home Page Spotlight"
+                
+            ]
+        },
+        {
+            "level": 2,
+            "name": "Silver",
+            "cost": "$75",
+            "benefits": [
+                "Entry in the Directory",
+                "Invitation for annual meeting with the mayor",
+                "Home Page Spotlight",
+                "Discounts for the movie theatre"
+            ]
+        },
+        {
+            "level": 3,
+            "name": "Gold",
+            "cost": "$100",
+            "benefits": [
+                "Entry in the Directory",
+                "Invitation for annual meeting with the mayor",
+                "Home Page Spotlight",
+                "Discounts for the movie theatre",
+                "Invitations for special events"
+            ]
+        }
+    ]
+}
