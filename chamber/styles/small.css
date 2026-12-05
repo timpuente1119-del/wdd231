@@ -449,6 +449,7 @@ dialog::backdrop{
     "button";
     text-align: left;
     padding: 0.5rem;
+    margin: 0.5rem;
     border: 1px solid var(--textcolor);
     justify-content: start;
     justify-items: start;
@@ -496,6 +497,12 @@ dialog::backdrop{
     padding: 0 1rem;
     width: 100%;
     align-self: center;
+}
+
+#welcome{
+    padding: .5rem 0;
+    margin: .5rem 0;
+    
 }
 /* -------------------------------- FOOTER ------------------------------ */
 footer{
