@@ -293,15 +293,24 @@ figure{
 /* -------------------------------- JOIN PAGE SPECIFIC ------------------------------ */
 .join-h1{
     text-align: center;
+    /* getting tutored by AI. It suggessted using margin to give spacing*/
+    margin: 1.5rem 0;
 }
 .join{
     display: flex;
     flex-direction: column;
+    /* getting tutored by AI. It suggessted using these spacing*/
+    max-width: 1100px;
+    margin: 0 auto 3rem auto;
+
+    /* AI suggested this because it prevents the form contents from touching screen edges */
+    padding: 0 1.5rem; 
 }
 .join-form{
     display: grid;
     grid-template-columns: 1fr;
-    padding: 5px;
+    /* AI suggested this. It separarates the fieldsets and submit button. */
+    gap: 1.5rem;
     
     
 }
@@ -424,6 +433,69 @@ dialog::backdrop{
     top: 10px;
     right: 10px;
     border: 1px solid white;
+}
+/* -------------------------------- DISCOVER PAGE ------------------------------ */
+#interests{
+    display: grid;
+    gap: 1rem;
+}
+#interests section{
+    display: grid;
+    grid-template-areas: 
+    "name"
+    "photo"
+    "description"
+    "address"
+    "button";
+    text-align: left;
+    padding: 0.5rem;
+    border: 1px solid var(--textcolor);
+    justify-content: start;
+    justify-items: start;
+    color: black;
+    background-color: var(--hover);
+    
+    border-radius: 20px;
+}
+
+#interests section h2{
+    margin: 0.5rem 0;
+    padding: 0 1rem;
+    grid-area: name;
+    justify-self: left;
+}
+
+#interests section figure{
+    grid-area: photo;
+    width: 100%;
+    max-width: 300px;
+    height: auto;
+    margin: 0.5rem 0;
+    justify-self: left;
+}
+
+#interests section figure img{
+    box-shadow: 0px 0px 10px 5px var(--hovertextcolor);
+}
+
+#interests section p{
+    grid-area: description;
+    padding: 0 1rem;
+    margin: 0.5rem 0;
+}
+
+#interests section address{
+    grid-area: address;
+    margin: 0.5rem 0;
+    padding: 0 1rem;
+}
+
+#interests section button{
+    grid-area: button;
+    margin: 0.5rem;
+    padding: 0 1rem;
+    width: 100%;
+    align-self: center;
 }
 /* -------------------------------- FOOTER ------------------------------ */
 footer{

@@ -1,4 +1,92 @@
-@media only screen and (min-width: 20rem) {
+@media only screen and (min-width: 38rem) {
+    header, main, nav, footer{
+        max-width: 900px;
+        margin: 0 auto;
+    }
+
+    /* -------------------------------- HEADER ------------------------------ */
+    header{
+        grid-template-columns: 24px auto;
+        row-gap: 10px;
+    }
+    /* -------------------------------- HAMBURGER ------------------------------ */
+    .hamburger{
+        display: none;
+    }
+    /* -------------------------------- HOMEPAGE - WEATHER ------------------------------ */
+    #weather{
+        flex-direction: row;
+    }
+
+    #forecast{
+        display: grid;
+    }
+
+    /* -------------------------------- HOMEPAGE - SPOTLIGHTS ------------------------------ */
+
+    #spotlights{
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+    }
+    /* -------------------------------- JOIN PAGE------------------------------ */
+
+    .join{
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+    }
+
+    #membership{
+        max-width: 500px;
+    }
+    /* -------------------------------- DISCOVER PAGE------------------------------ */
+
+    #interests section{
+    
+    grid-template-areas: 
+    "photo name"
+    "photo description"
+    "photo address"
+    "photo button";
+
     
     
+    }
+
+    #interests section figure img{
+        width: 300px; 
+        box-shadow: 0px 0px 10px 5px var(--hovertextcolor);
+    }
+
+    #interests section figure img:hover{
+        transform: scale(.9);
+        transition: transform 0.5s ease-in-out;
+        box-shadow: 0px 0px 10px 5px var(--hovertextcolor);
+    }
+
+
+    /* -------------------------------- NAVIGATION ------------------------------ */
+    .navigation, .navigation.show{
+        display: block;
+        width: 100%;
+        grid-column: 1 / -1;
+    }
+
+    .navigation ul{
+        display: flex;
+        flex-direction: row;
+        
+    }
+
+    .navigation li{
+        width: 100%;
+    }
+
+    .navigation a{
+        border: none;
+    }
+
+    /* -------------------------------- FOOTER------------------------------ */
+    footer{
+        grid-template-columns: 1fr 2fr 1fr;
+    }
 }

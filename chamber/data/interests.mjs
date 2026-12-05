@@ -1,4 +1,4 @@
-export const interest = [
+export const interests = [
     {
         "name": "Copper Sky Recreation Complex",
         "address": "Copper Sky, 44345 M.L.K. Jr. Blvd, Maricopa, AZ 85138",
