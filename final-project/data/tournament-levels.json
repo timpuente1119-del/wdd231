@@ -1,0 +1,44 @@
+{
+    "levels":[
+        {
+            "level": 0,
+            "dates": "March 1st - March 3rd",
+            "name": "Local",
+            "entry-fee": "$10",
+            "Prize": [
+                
+                    
+                    "Entry in the State Tournament",
+                    "$500 Walmart Gift Card"
+                
+            ]
+
+
+        },
+        {
+            "level": 1,
+            "dates": "May 4th - May 7th",
+            "name": "State",
+            "entry-fee": "$40",
+            "Prize": [
+                
+                    "Entry in the National Tournament",
+                    "2 Card packs of Chaos Origins",
+                    "$1000 Cash prize"
+                
+            ]
+        },
+        {
+            "level": 2,
+            "dates": "June 1st - June 4th",
+            "name": "National",
+            "entry-fee": "$75",
+            "Prize": [
+                "National Championship Trophy",
+                "10 Card packs of Chaos Origins, Glorious Victors, and  Magnificent Maestros",
+                "$10,000 Cash prize"
+                
+            ]
+        }
+    ]
+}
