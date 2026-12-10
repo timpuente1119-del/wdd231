@@ -329,3 +329,7 @@ p a{
 p a:hover{
     text-decoration: underline;
 }
+
+footer a{
+    text-decoration: none;
+}
