@@ -38,7 +38,8 @@
 
 <body>
     <header>
-        
+        <img src="images/champions.svg" alt="Tournament Logo" width="16" height="16">
+        <span>Yu-Gi-Oh! Tournament: Booking </span>
         <button id="ham-btn" class="hamburger" aria-label="Toggle navigation"></button>
 
          <nav id="nav-bar" class="navigation">
@@ -51,9 +52,48 @@
     </header>
 
     <main>
-        <form>
-            
-        </form>
+        <h1>Book Your Tournament</h1>
+        <div class="booking">
+             <form method="GET" action="thank-you.html" class="booking-form">
+                <fieldset class="tournament-choices">
+                    <legend>Tournament Level</legend>
+                    <label for="level">Tournament Level
+                        <select name="level" id="level" title="Choose your desired tournament level">
+                            <option value="" disabled selected>Please select an option</option>
+                            <option value="local">Local</option>
+                            <option value="state">State</option>
+                            <option value="national">National</option>
+                        </select>
+                    </label>
+
+                </fieldset>
+
+                <fieldset class="tournament-dates">
+                    <legend>Choose Your Duel Date</legend>
+
+
+                </fieldset>
+
+                <fieldset class="contact-info">
+                    <legend>Contact Information</legend>
+                    <label for="first">First Name* <input type="text" id="first" name="first" required autocomplete="given-name" title="Enter your first name here"></label>
+                    <label for="last">Last Name* <input type="text" required name="last" id="last" autocomplete="family-name" title="Enter your last name"></label>
+
+                </fieldset>
+
+                <input type="hidden" name="timestamp" id="timestamp">
+                <input type="submit" value="Book Tournament">
+            </form>
+
+            <div id="tournament" class= "levels">
+
+            </div>
+
+            <dialog id="tournament-details">
+
+            </dialog>
+        </div>
+       
 
     </main>
 

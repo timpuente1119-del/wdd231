@@ -113,6 +113,7 @@ header span{
 .navigation li.current a{
     background-color: #E07A5F;
     border-radius: 4px;
+    color: var(--h2primary);
 
 }
 
@@ -216,8 +217,44 @@ h1{
 
 }
 
+.tournament-info{
+    display: grid;
+   justify-content: center;
+   justify-items: stretch;
+    width: 100%;
+    margin: 5px;
+    padding: 5px;
+    border-radius: 4px;
+    gap: 10px;
 
+}
 
+.tournament-info section{
+    border: 1px solid silver;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    margin: 5px;
+    padding: 5px;
+    border-radius: 4px;
+    gap: 10px;
+
+}
+
+.local{
+    background-color: black;
+    color: var(--textcolor);
+}
+
+.state{
+    background-color: var(--textcolor);
+    color: var(--h2primary);
+}
+
+.national{
+    background-color: gold;
+    color: black;
+}
 
 
 
