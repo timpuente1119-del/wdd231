@@ -8,6 +8,7 @@
     header{
         grid-template-columns: 24px auto;
         row-gap: 10px;
+        padding-right: 10px;
     }
     /* -------------------------------- HAMBURGER ------------------------------ */
     .hamburger{
@@ -16,7 +17,7 @@
     /* -------------------------------- HOMEPAGE - WEATHER ------------------------------ */
     #weather{
     display: grid;
-    grid-template-columns: 1fr 1fr;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 2fr);
     gap: 10px;
     justify-content: space-around;
     margin: 5px;
@@ -25,7 +26,7 @@
 
     #forecast{
         display: grid;
-        grid-template-columns: repeat(3, 1fr);
+        grid-template-columns: repeat(3, minmax(0, 1fr));
     }
 
     #forecast h3{
@@ -34,12 +35,7 @@
     }
 
 
-    /* -------------------------------- HOMEPAGE - SPOTLIGHTS ------------------------------ */
-
-    #spotlights{
-        display: grid;
-        grid-template-columns: repeat(3, 1fr);
-    }
+    
 /* -------------------------------- NAVIGATION ------------------------------ */
     .navigation, .navigation.show{
         display: block;
@@ -50,15 +46,24 @@
     .navigation ul{
         display: flex;
         flex-direction: row;
+        align-items: stretch;
         
     }
 
     .navigation li{
+        display: flex;
+        vertical-align: top;
         width: 100%;
     }
 
     .navigation a{
-        border: none;
+        display: flex;
+        width: 100%;
+        justify-content: center;
+        align-items: center;
+        border: 1px solid transparent;
+        
+
     }
 
     /* -------------------------------- FOOTER------------------------------ */
