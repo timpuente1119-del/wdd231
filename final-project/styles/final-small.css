@@ -389,11 +389,7 @@ dialog::backdrop{
     border: 1px solid white;
 } 
 
-#particpants{
-    display: flex;
-    justify-content: center;
-    justify-items: center;
-}
+
 
 #participants section{
     display: flex;
@@ -403,7 +399,7 @@ dialog::backdrop{
 }
 
 #participants section table{
-    gap: 1rem;
+    
 }
 /* -------------------------------- FOOTER ------------------------------ */
 footer{
