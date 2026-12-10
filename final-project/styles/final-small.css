@@ -35,6 +35,7 @@ header {
     
     column-gap: 8px;
     align-items: end;
+    background-color: black;
 }
 
 header img{
@@ -244,18 +245,122 @@ h1{
 .local{
     background-color: black;
     color: var(--textcolor);
+    padding: 10px;
 }
+
+.local h3{
+    padding: 10px;
+}
+
+
 
 .state{
     background-color: var(--textcolor);
     color: var(--h2primary);
+    padding: 10px;
+}
+
+.state h3{
+    padding: 10px
 }
 
 .national{
     background-color: gold;
     color: black;
+    padding: 10px;
 }
 
+.national h3{
+    padding: 10px;
+}
+
+.booking{
+    display: flex;
+    flex-direction: column;
+    /* getting tutored by AI. It suggessted using these spacing*/
+    max-width: 1100px;
+    margin: 0 auto 3rem auto;
+
+    /* AI suggested this because it prevents the form contents from touching screen edges */
+    padding: 0 1.5rem; 
+}
+.booking-form{
+    display: grid;
+    grid-template-columns: 1fr;
+    /* AI suggested this. It separarates the fieldsets and submit button. */
+    gap: 1.5rem;
+    
+    
+}
+/* Tim, freaking remember that <label> elements are inline by default
+If not changed, both the label and input, if the label is wrapped around the input, will be right next
+ to each other.  */
+.booking-form label{
+    display: flex;
+    flex-direction: column;
+    padding: 5px;
+
+
+}
+
+.booking-form label:has(input[type="radio"]){
+    flex-direction: row;
+    align-items: center;
+    gap: 5px;
+}
+
+.booking-form input{
+    width: 100%;
+    
+    /* this is to directly target the submit button. 
+    Running into an issue with aligning on the left hand side. */
+    &[type="submit"]{
+        width: fit-content;
+        justify-self: center;
+    }
+}
+
+.booking-form input[type="radio"]{
+    width: auto;
+    display: inline-block;
+    margin-right: 8px;
+}
+
+@keyframes fadeIn{
+    0%{
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+    100%{
+        opacity: 1;
+        transform: translateY(0px);
+    }
+    
+}
+#tournament{
+    display: grid;
+    justify-content: center;
+    justify-items: stretch;
+    width: 100%;
+    margin: 5px;
+    
+}
+
+#tournament section{
+    border: 1px solid white; 
+    margin: 5px;
+    text-align: center;
+    border-radius: 4px;
+    width: 100%;
+    animation-name: fadeIn;
+    animation-duration: 2s;
+
+    
+}
+
+button{
+    padding: 5px;
+}
 
 
 dialog{

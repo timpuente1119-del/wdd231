@@ -59,8 +59,8 @@
              <form method="GET" action="thank-you.html" class="booking-form">
                 <fieldset class="tournament-choices">
                     <legend>Tournament Level</legend>
-                    <label for="level">Tournament Level
-                        <select name="level" id="level" title="Choose your desired tournament level">
+                    <label for="level">Tournament Level*
+                        <select name="level" id="level" title="Choose your desired tournament level" required>
                             <option value="" disabled selected>Please select an option</option>
                             <option value="local">Local</option>
                             <option value="state">State</option>
@@ -81,7 +81,7 @@
                     <label for="first">First Name* <input type="text" id="first" name="first" required autocomplete="given-name" title="Enter your first name here"></label>
                     <label for="last">Last Name* <input type="text" required name="last" id="last" autocomplete="family-name" title="Enter your last name"></label>
                     <label for="email">Email* <input type="email" name="email" id="email" autocomplete="email" placeholder="myemail@gmail.com" title="Enter your email address here" required></label>
-                    <label for="phone-number">Phone Number* <input type="tel" name="phone-number" id="phone-number" required autocomplete="tel" title="Enter your phone number here"></label>
+                    <label for="phone-number">Phone Number* <input type="tel" name="phone-number" id="phone-number" placeholder="444 444 4444" autocomplete="tel" title="Enter your phone number here"></label>
                     <label for="nickname">Nickname*<input type="text" name="nickname" id="nickname" required autocomplete="nickname" placeholder="Avenger" title="What nickname would you like?"></label>
 
                 </fieldset>
