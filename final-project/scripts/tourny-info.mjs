@@ -1,7 +1,7 @@
 import {showLevel} from "./modal.mjs"
 
 const url = 'https://timpuente1119-del.github.io/wdd231/final-project/data/tournament-levels.json'
-const cards = document.querySelector('.tournament-info');
+const cards = document.querySelector('#tournament');
 
 export async function getTLevels(){
     try{

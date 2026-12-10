@@ -6,3 +6,5 @@ displayResults(await apiFetch());
 displayForecast(await forecastFetch());
 
 displayHomeLevels(await getTLevels());
+
+

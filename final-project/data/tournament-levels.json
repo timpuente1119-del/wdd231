@@ -2,7 +2,11 @@
     "levels":[
         {
             "level": 0,
-            "dates": "March 1st - March 3rd",
+            "dates": ["March 1st",
+                        "March 2nd",
+                        "March 3rd",
+                        "March 4th"
+            ],
             "name": "Local",
             "fee": "$10",
             "prizes": [
@@ -17,7 +21,11 @@
         },
         {
             "level": 1,
-            "dates": "May 4th - May 7th",
+            "dates":["May 4th",
+                        "May 5th",
+                        "May 6th",
+                        "May 7th"
+            ],
             "name": "State",
             "fee": "$40",
             "prizes": [
@@ -30,7 +38,11 @@
         },
         {
             "level": 2,
-            "dates": "June 1st - June 4th",
+            "dates": ["June 1st",
+                        "June 2nd",
+                        "June 3rd",
+                        "June 4th"
+            ],
             "name": "National",
             "fee": "$75",
             "prizes": [
